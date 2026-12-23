@@ -132,6 +132,18 @@
         length="19413918"
         type="application/octet-stream" />
     </item>
+        <item>
+      <title>Unverb 2026-12-23-01-48</title>
+      <pubDate>Wed, 23 Dec 2026 01:45:22 +0000</pubDate>
+      <sparkle:version>202612230148</sparkle:version>
+      <sparkle:shortVersionString>2026.1223.148</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/UnverbApp/Unverb-macOS-Releases/releases/download/2026-12-23-01-48/Unverb-2026-12-23-01-48.dmg"
+        sparkle:edSignature="xntgysY/B4e8YeaEjcbhaAxxeAk5wet4+iRJxxeivoMhUmLINZYBuB/SH26puSnKCB1Vk687Gy7U1OwqXYg7Cw=="
+        length="43413950"
+        type="application/octet-stream" />
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
